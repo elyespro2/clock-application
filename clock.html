@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset='utf-8'>
+    <meta http-equiv='X-UA-Compatible' content='IE=edge'>
+    <title>Countdown Timer</title>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <link href="main.css" rel="stylesheet" type="text/css">
+    <script src="calculator constuct.js" ></script>
+</head>
+<body id="eess">
+    <div class="container">
+        <h1>Enter Time:</h1>
+        <form>
+            <label for="hour">Hours:</label>
+            <input type="number" name="Hours" id="hour" min="0">
+
+            <label for="minute">Minutes:</label>
+            <input type="number" name="Minutes" id="minute" min="0" max="59">
+
+            <label for="sec">Seconds:</label>
+            <input type="number" name="Sec" id="sec" min="0" max="59">
+        </form>
+        
+        <button onclick="countdown()" id="ee">OK</button>
+    </div>
+
+    <div>
+        <h1 id="count">00:00:00</h1>
+        <div style="text-align: center;">
+            <button id="start" class="buttons" onclick="start()" disabled>Start</button>
+            <button id="zzz" class="buttons" onclick="pause()" disabled>Pause</button>
+            <button id="continue" class="buttons" onclick="continye()" disabled>Continue</button>
+            <button id="stop" class="buttons" onclick="stop()" disabled>Stop</button>
+        </div>
+    </div>
+</body>
+</html>
